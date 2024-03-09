@@ -5,8 +5,8 @@
 
 
 Nomes dos integrantes:
-Gabriel Matozo de Almeida RA: 22.121.116-2
-João Victor Passos de Moura RA: 22.121.117-0
-Pedro Andres Pires RA: 22.121.083-4
-Vitor Henrique de Oliveira Costa RA: 22.121.078-4
+<br>Gabriel Matozo de Almeida RA: 22.121.116-2<br>
+<br>João Victor Passos de Moura RA: 22.121.117-0<br>
+<br>Pedro Andres Pires RA: 22.121.083-4<br>
+<br>Vitor Henrique de Oliveira Costa RA: 22.121.078-4<br>
 
