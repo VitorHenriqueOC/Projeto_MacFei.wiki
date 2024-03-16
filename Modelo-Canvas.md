@@ -1,2 +1,8 @@
 # Modelo Canvas
-![ModeloCanvas](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/2ec1a1b5-fdb1-4069-9f4f-b18127f7087e)
+![ModeloCanvas](Introducao_do_projeto/Canvas.pdf)
+
+
+
+![Modelo Canva]
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/9b54a971-4940-4db5-9f90-1f0cf41c2014)
+
