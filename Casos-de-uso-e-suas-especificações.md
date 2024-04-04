@@ -1,5 +1,5 @@
 # Diagrama de casos de uso
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/fc5db585-31ea-4046-ac9f-bbaed8928e07)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/ab285ccc-7cc6-49ee-95cf-13efcba99e5f)
 # Especificações
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/2e8bc781-a237-4ff9-9372-2fd162102d8f)
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/423bc18e-0144-4fb4-b052-d91043e8138b)
