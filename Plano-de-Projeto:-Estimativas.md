@@ -1,6 +1,9 @@
 ### Estimativa baseada em Pontos de UC:
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/1fc149dc-2619-4932-9bbd-9f4db57d4297)
 
+### UC01
+Tipo de Interação: 
+
 ### Estimativa baseada em PUC:
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/7947dea3-37b0-47bd-a6f3-6aeb5d10daa9)
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/9124dd93-c897-4801-aba0-c64d28a06ee5)
