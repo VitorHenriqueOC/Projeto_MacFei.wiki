@@ -1,8 +1,17 @@
 ### Estimativa baseada em Pontos de UC:
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/1fc149dc-2619-4932-9bbd-9f4db57d4297)
 
-### UC01
-Tipo de Interação: 
+### UC-01:Ver cardápio
+Tipo de Interação: (5) - sistema acessado interagindo através da rede. (TCP/IP) e cliente interagindo através de interface gráfica.
+Regra de Negócio: (1) - Cliente acessa cardápio
+Entidades: (1) - Cliente
+Tipo de Manipulação: (1) - Ler
+
+### UC-02:Atualizar cardápio
+Tipo de Interação: (5) - sistema acessado interagindo através da rede. (TCP/IP) e lanchonete interagindo através de interface gráfica.
+Regra de Negócio: (2) - Lanchonete é a única que pode atualizar o cardápio
+Entidades: (1) - Lanchonete
+Tipo de Manipulação: (3) - Atualizar
 
 ### Estimativa baseada em PUC:
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/7947dea3-37b0-47bd-a6f3-6aeb5d10daa9)
