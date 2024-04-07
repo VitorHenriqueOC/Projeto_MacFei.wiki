@@ -8,7 +8,7 @@
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/30f825c6-faef-4c5c-96b2-f406f6f81687)
 
 ### Estimativa baseada em Pontos de UC:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/1fc149dc-2619-4932-9bbd-9f4db57d4297)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/1962417a-d3af-40d7-b83f-ca47ac11c3dd)
 
 ### UC-01:Ver cardápio
 Tipo de Interação: (5) - sistema acessado interagindo através da rede. (TCP/IP) e cliente interagindo através de interface gráfica.
@@ -54,16 +54,14 @@ Tipo de Manipulação: (3) - Atualizar
 
 
 ### Estimativa baseada em PUC:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/7947dea3-37b0-47bd-a6f3-6aeb5d10daa9)
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/9124dd93-c897-4801-aba0-c64d28a06ee5)
-
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/181d52af-359a-4fc6-9ac6-2a1d3de14032)![image]
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/8771e633-1449-437e-b937-8fedf19fb8a2)
 
 ### Produtividade Média:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/c81b27c4-acf9-400b-b38a-9311029cdb6f)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/8a32cf18-3573-4703-a8f7-b2a077b10337)
 
 ### Esforço:
-
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/01d3b4c6-b0fb-41fa-800a-09f634b159da)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/cc42b08b-2722-4d72-9c2d-829eb6761cd8)
 
 ### Custo do projeto:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/5115788e-834b-435b-b899-a565d9c7cb11)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/356cea3b-e434-4dd0-a49a-a17b19f4c626)
