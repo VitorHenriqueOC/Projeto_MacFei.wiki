@@ -54,7 +54,7 @@ Tipo de Manipulação: (3) - Atualizar.<br/>
 
 
 ### Estimativa baseada em PUC:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/181d52af-359a-4fc6-9ac6-2a1d3de14032)![image]
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/181d52af-359a-4fc6-9ac6-2a1d3de14032)
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/8771e633-1449-437e-b937-8fedf19fb8a2)
 
 ### Produtividade Média:
