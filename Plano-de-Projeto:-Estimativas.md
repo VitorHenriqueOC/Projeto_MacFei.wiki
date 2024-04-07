@@ -12,15 +12,46 @@
 
 ### UC-01:Ver cardápio
 Tipo de Interação: (5) - sistema acessado interagindo através da rede. (TCP/IP) e cliente interagindo através de interface gráfica.
-Regra de Negócio: (1) - Cliente acessa cardápio
+Regra de Negócio: (1) - Cardápio tem que está disponível a todo momento para qualquer um acessar
 Entidades: (1) - Cliente
 Tipo de Manipulação: (1) - Ler
 
 ### UC-02:Atualizar cardápio
 Tipo de Interação: (5) - sistema acessado interagindo através da rede. (TCP/IP) e lanchonete interagindo através de interface gráfica.
-Regra de Negócio: (2) - Lanchonete é a única que pode atualizar o cardápio
+Regra de Negócio: (1) - Lanchonete é a única que pode atualizar o cardápio.
 Entidades: (1) - Lanchonete
 Tipo de Manipulação: (3) - Atualizar
+
+### UC-03:Agendar Pedido
+Tipo de Interação: (5) - sistema acessado interagindo através da rede. (TCP/IP) e lanchonete interagindo através de interface gráfica.
+Regra de Negócio: (2) - Cliente agenda o pedido e a lanchonete visualiza o agendamento do pedido 
+Entidades: (2) - Cliente e Lanchonete
+Tipo de Manipulação: (3) - Atualizar
+
+### UC-04:Cancelar Pedido
+Tipo de Interação: (5) - sistema acessado interagindo através da rede. (TCP/IP) e lanchonete interagindo através de interface gráfica.
+Regra de Negócio: (1) - Cliente pode cancelar o pedido 
+Entidades: (1) - Cliente
+Tipo de Manipulação: (1) - Excluir
+
+### UC-05:Visualizar Pedido
+Tipo de Interação: (5) - sistema acessado interagindo através da rede. (TCP/IP) e lanchonete interagindo através de interface gráfica.
+Regra de Negócio: (2) - A lanchonete visualiza o pedido por ordem pedido e o cliente pode visualizar o seu pedido
+Entidades: (2) - Cliente e Lanchonete
+Tipo de Manipulação: (1) - Ler
+
+### UC-06:Pagar Pedido
+Tipo de Interação: (5) - sistema acessado interagindo através da rede. (TCP/IP) e lanchonete interagindo através de interface gráfica.
+Regra de Negócio: (1) - O cliente paga o seu pedido
+Entidades: (1) - Cliente
+Tipo de Manipulação: (2) - Criar
+
+### UC-07:Gerenciar Estoque
+Tipo de Interação: (5) - sistema acessado interagindo através da rede. (TCP/IP) e lanchonete interagindo através de interface gráfica.
+Regra de Negócio: (1) - A lanchonete é a única que pode atualizar o seu estoque.
+Entidades: (1) - Lanchonete
+Tipo de Manipulação: (3) - Atualizar
+
 
 ### Estimativa baseada em PUC:
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/7947dea3-37b0-47bd-a6f3-6aeb5d10daa9)
