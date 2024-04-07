@@ -1,3 +1,12 @@
+
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/9a23ead8-c56d-43c4-a31f-77ddea0f4cef)
+
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/ec0362e9-b39b-4405-8e2c-3047ea5c1994)
+
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/1c10e9ee-7329-42ba-8cb5-0684313d0502)
+
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/30f825c6-faef-4c5c-96b2-f406f6f81687)
+
 ### Estimativa baseada em Pontos de UC:
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/1fc149dc-2619-4932-9bbd-9f4db57d4297)
 
