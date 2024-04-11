@@ -7,3 +7,7 @@
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/b8236430-3644-4093-ab97-691c65f341ca)
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/25b1e126-90b3-4961-b38b-1eac949da71b)
 
+### Operações candidatas a serviço
+
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/e831c209-945b-4d59-875a-46f88be3844e)
+
