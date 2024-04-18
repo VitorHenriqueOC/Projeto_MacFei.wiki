@@ -9,8 +9,7 @@
 
 ### Operações candidatas a serviço
 
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/e269714d-8849-4cf0-9e44-639348f6eca1)
-
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/ec77e321-b613-42b7-a35f-cc1c346b2a7e)
 
 ### GAP
 
