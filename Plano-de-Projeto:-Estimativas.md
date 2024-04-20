@@ -66,7 +66,7 @@ Tipo de Manipulação: (3) - Atualizar.<br/>
 
 
 ### Esforço:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/93f4a078-7e80-43a7-a366-f3d1a98110b0)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/93f4a078-7e80-43a7-a366-f3d1a98110b0)<br/>
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/ec04b533-ebf5-4785-9df7-a27a2e6a894c)
 
 
