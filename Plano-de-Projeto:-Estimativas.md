@@ -62,10 +62,13 @@ Tipo de Manipulação: (3) - Atualizar.<br/>
 
 
 ### Produtividade Média:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/8a32cf18-3573-4703-a8f7-b2a077b10337)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/5f295051-6d58-4009-97ab-d99d8121d5d2)
+
 
 ### Esforço:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/cc42b08b-2722-4d72-9c2d-829eb6761cd8)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/93f4a078-7e80-43a7-a366-f3d1a98110b0)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/ec04b533-ebf5-4785-9df7-a27a2e6a894c)
+
 
 ### Custo do projeto:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/356cea3b-e434-4dd0-a49a-a17b19f4c626)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/bc1965ec-463a-4620-865e-bb96b6d78562)
