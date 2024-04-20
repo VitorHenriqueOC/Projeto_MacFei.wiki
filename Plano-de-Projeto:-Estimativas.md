@@ -43,13 +43,13 @@ Entidades: (2) - Pedido.<br/>
 Tipo de Manipulação: (1) - Ler.<br/>
 
 ### UC-06:Pagar Pedido
-Tipo de Interação: (5) - sistema acessado interagindo através da rede.<br/>
+Tipo de Interação: (3) - sistema acessado interagindo através da rede.<br/>
 Regra de Negócio: (1) - O cliente paga o seu pedido.<br/>
 Entidades: (1) - Cliente.<br/>
 Tipo de Manipulação: (2) - Criar.<br/>
 
 ### UC-07:Gerenciar Estoque
-Tipo de Interação: (5) - Um usuário interagindo através de interface gráfica.<br/>
+Tipo de Interação: (3) - Um usuário interagindo através de interface gráfica.<br/>
 Regra de Negócio: (1) - A lanchonete é a única que pode atualizar o seu estoque.<br/>
 Entidades: (1) - Estoque.<br/>
 Tipo de Manipulação: (3) - Atualizar.<br/>
