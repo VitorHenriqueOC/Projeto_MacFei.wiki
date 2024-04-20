@@ -11,10 +11,12 @@
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/1962417a-d3af-40d7-b83f-ca47ac11c3dd)
 
 ### UC-01:Ver cardápio
-Tipo de Interação: (5) - sistema acessado interagindo através da rede. (TCP/IP) e cliente interagindo através de interface gráfica.<br/>
-Regra de Negócio: (1) - Cardápio tem que está disponível a todo momento para qualquer um acessar.<br/>
-Entidades: (1) - Cliente.<br/>
-Tipo de Manipulação: (1) - Ler.<br/>
+UC-01:Ver Cardápio<br/>
+Tipo de Interação:(3) – Um usuário interagindo através de interface gráfica.<br/>
+Regra de Negócio:(1) – Cardápio tem que está disponível a todo momento para qualquer um acessar.<br/>
+Entidade:(1) – Cardápio<br/>
+Tipo de Manipulação:(1) – Ler<br/>
+
 
 ### UC-02:Atualizar cardápio
 Tipo de Interação: (5) - sistema acessado interagindo através da rede. (TCP/IP) e lanchonete interagindo através de interface gráfica.<br/>
