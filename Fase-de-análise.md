@@ -6,7 +6,7 @@
 
 ### GAP
 
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/15f91a26-067e-4f5f-961c-2d3eb8fd5b59)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/0dfc2543-a9cd-49ae-bb6f-2d7ff94d880e)
 
 
 
