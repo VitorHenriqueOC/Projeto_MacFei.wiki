@@ -8,4 +8,5 @@
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/7ff60de6-cb96-416b-9ad8-403888b8d30a)
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/8d380e64-ecd9-4050-9b92-bf85ec4f82ff)
 
+### Versão 2.0 das especificações
 
