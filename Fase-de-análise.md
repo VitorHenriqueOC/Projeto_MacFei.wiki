@@ -2,7 +2,7 @@
 
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/bfc85455-8b57-4426-a163-3051d109ee52)
 
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/5b612983-b545-4727-b0fd-9572161e5e3d)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/823cfea4-c51d-49bb-b195-ee6bd0a92ccc)
 
 ### GAP
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/da8f0c55-7a8a-42bd-8e16-9543841a6e1a)
