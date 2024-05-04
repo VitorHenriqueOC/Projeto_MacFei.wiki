@@ -51,8 +51,8 @@ Tipo de Manipulação: (2) - Criar.<br/>
 
 
 ### Estimativa baseada em PUC:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/e278ab0d-dd74-4b1c-a27a-7d7cceb91fbb)
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/362ca26c-2f06-4dab-a319-e2321df16c6d)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/5d9cdd11-97ec-4eef-9c91-e5107df92a0c)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/94cf47a1-7c08-4512-9e6c-711b8a0063d4)
 
 
 ### Produtividade Média:
