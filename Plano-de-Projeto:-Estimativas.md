@@ -8,7 +8,8 @@
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/30f825c6-faef-4c5c-96b2-f406f6f81687)
 
 ### Estimativa baseada em Pontos de UC:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/5a1e68db-8f26-4563-b4c0-5805604e7429)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/ae5203af-a68f-4f83-8fe0-14492921f72a)
+
 
 
 ### UC-01:Ver cardápio
