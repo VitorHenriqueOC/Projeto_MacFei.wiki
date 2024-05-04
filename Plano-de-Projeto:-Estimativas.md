@@ -56,14 +56,10 @@ Tipo de Manipulação: (2) - Criar.<br/>
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/94cf47a1-7c08-4512-9e6c-711b8a0063d4)
 
 
-### Produtividade Média:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/5f295051-6d58-4009-97ab-d99d8121d5d2)
-
-
 ### Esforço:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/93f4a078-7e80-43a7-a366-f3d1a98110b0)<br/>
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/ec04b533-ebf5-4785-9df7-a27a2e6a894c)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/e208d666-8ec9-471b-886e-ae00cfecdb43)
 
 
 ### Custo do projeto:
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/bc1965ec-463a-4620-865e-bb96b6d78562)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/69371e6c-9560-4aa2-a00a-f63c4df5b6b1)
+
