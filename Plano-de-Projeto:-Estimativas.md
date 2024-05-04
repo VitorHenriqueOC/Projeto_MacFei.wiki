@@ -48,11 +48,6 @@ Regra de Negócio: (1) - O cliente paga o seu pedido.<br/>
 Entidades: (1) - Cliente.<br/>
 Tipo de Manipulação: (2) - Criar.<br/>
 
-### UC-07:Gerenciar Estoque
-Tipo de Interação: (3) - Um usuário interagindo através de interface gráfica.<br/>
-Regra de Negócio: (1) - A lanchonete é a única que pode atualizar o seu estoque.<br/>
-Entidades: (1) - Estoque.<br/>
-Tipo de Manipulação: (3) - Atualizar.<br/>
 
 
 ### Estimativa baseada em PUC:
