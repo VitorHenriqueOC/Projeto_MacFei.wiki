@@ -12,3 +12,5 @@
  
 
 ### Análise dos GAPS
+
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/0dfc2543-a9cd-49ae-bb6f-2d7ff94d880e)
