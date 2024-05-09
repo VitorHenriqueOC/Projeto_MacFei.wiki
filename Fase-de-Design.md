@@ -13,7 +13,7 @@ _Mensagem: Dados do pedido_
 
 ### Interfaces dos serviços
 
-![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/fa9c3a3f-cd78-40f7-85b9-c782a886a7b3)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/119986484/f6921868-99ab-4734-a72b-2d7f7dde2031)
 
 ### Políticas e SLA's das operações dos serviços
 
