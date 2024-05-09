@@ -18,10 +18,10 @@
 
 
 
+### Diagrama de Casos de uso
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/ee3de72f-54f3-494c-bff2-5425bd5902c2)
 
-
-
-### Casos de uso
+## Especificações dos casos de uso
 
 
 ### Requisitos Não Funcionais
