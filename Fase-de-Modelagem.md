@@ -6,7 +6,7 @@
 
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/45370670-17fa-4ce7-9724-1eed464a360a)
 
-## Especificações das tarefas do To be
+##_ Especificações das tarefas do To be_
 
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/d0aaca95-92e0-48f5-a54b-a445f8987f8a)
 
@@ -21,7 +21,7 @@
 # Diagrama de Casos de uso
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/ee3de72f-54f3-494c-bff2-5425bd5902c2)
 
-## Especificações dos casos de uso
+## _Especificações dos casos de uso_
 
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/2e8bc781-a237-4ff9-9372-2fd162102d8f)
 
