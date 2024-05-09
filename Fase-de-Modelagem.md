@@ -1,8 +1,8 @@
-### Diagrama As Is
+# Diagrama As Is
 ![Diagrama_As_Is-Página-1 drawio](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/1c7a324d-ec0d-42f7-8aa0-9560f5f179dc)
 
 
-### Diagrama To be
+# Diagrama To be
 
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/45370670-17fa-4ce7-9724-1eed464a360a)
 
@@ -18,7 +18,7 @@
 
 
 
-### Diagrama de Casos de uso
+# Diagrama de Casos de uso
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/ee3de72f-54f3-494c-bff2-5425bd5902c2)
 
 ## Especificações dos casos de uso
@@ -37,6 +37,6 @@
 
 
 
-### Requisitos Não Funcionais
+# Requisitos Não Funcionais
 
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/169c68ca-2d46-439c-9c8e-15517ceab8af)
