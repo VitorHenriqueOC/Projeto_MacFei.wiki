@@ -38,3 +38,5 @@
 
 
 ### Requisitos Não Funcionais
+
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/169c68ca-2d46-439c-9c8e-15517ceab8af)
