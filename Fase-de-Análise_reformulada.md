@@ -4,6 +4,7 @@
 
 
 ### Definição das operações candidatas a serviço(Entidade, Tarefa e Utilitários)
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/09bebb81-53db-4886-bbc2-6c9984de8a30)
 
 
 ### Análise dos GAPS
