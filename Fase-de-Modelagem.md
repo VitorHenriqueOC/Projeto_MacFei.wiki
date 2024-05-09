@@ -4,6 +4,9 @@
 
 ### Diagrama To be
 
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/127260693/45370670-17fa-4ce7-9724-1eed464a360a)
+
+
 
 ### Casos de uso
 
