@@ -7,4 +7,8 @@
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/09bebb81-53db-4886-bbc2-6c9984de8a30)
 
 
+### Diagrama das operações candidatas a serviço
+![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/995dc381-9f66-4463-a98d-0806352aea12)
+ 
+
 ### Análise dos GAPS
