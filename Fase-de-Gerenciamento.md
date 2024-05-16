@@ -22,7 +22,7 @@
 
 
 # Métricas para identificar o sucesso do projeto:
-1. O sistema funcionar 14h por 6 dias.
-2. Sua taxa de resposta estar no intervalo entre 2 a 4 segundos.
-3. Ter no máximo 2 quedas do sistema no dia.
-4. O usuário possa realizar seus pedidos com sucesso em no máximo 1 tentativa.
+1. O usuário possa agendar os seus pedidos com antecedência
+2. O usuário pode cancelar o pedido.
+3. A lanchonete pode remover itens do cardápio, adicionar e atualizar.
+4. O usuário pode visualizar o cardápio no período das 7h até às 22h de segunda a sábado.
