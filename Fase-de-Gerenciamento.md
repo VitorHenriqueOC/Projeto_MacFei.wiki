@@ -22,7 +22,7 @@
 
 
 # Métricas para identificar o sucesso do projeto:
-1. O usuário possa agendar os seus pedidos com antecedência
-2. O usuário pode cancelar o pedido.
-3. A lanchonete pode remover itens do cardápio, adicionar e atualizar.
-4. O usuário pode visualizar o cardápio no período das 7h até às 22h de segunda a sábado.
+1. Redução do tempo de espera nas filas.
+2. Transparência na precificação dos produtos.
+3. Agendamento antecipado de pedidos.
+4. Visualização do cardápio online. 
