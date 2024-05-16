@@ -1,5 +1,5 @@
 # Realizar Pedido (Serviço tarefa)
-## Métricas
+## Métricas de funcionamento do serviço
 1. O tempo de resposta deve ser de 5 segundos.
 2. O sistema pode cair 2 vezes no período 8h.
 3. O usuário pode tentar fazer o mesmo pedido 3 vezes seguidas.
