@@ -21,7 +21,7 @@
 # Diagrama de Casos de uso
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417558/ee3de72f-54f3-494c-bff2-5425bd5902c2)
 
-## _Especificações dos casos de uso_
+## Especificações dos casos de uso_
 
 ![image](https://github.com/VitorHenriqueOC/Projeto_MacFei/assets/125417097/2e8bc781-a237-4ff9-9372-2fd162102d8f)
 
